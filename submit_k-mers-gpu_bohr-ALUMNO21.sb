@@ -1,0 +1,25 @@
+#!/bin/bash
+#SBATCH -p hpc-bio-bohr-excl
+#SBATCH --chdir=/home/alumno21/lab-gpu
+#SBATCH -J kmers_gpu
+#SBATCH --output=kmers_bohr-%j.out
+#SBATCH --error=kmers_bohr-%j.err
+
+module load anaconda/2025.06
+
+echo "==============================="
+echo "PRUEBA 1: N=300, LENGTH=1000"
+echo "==============================="
+KMERS_N=300 KMERS_LENGTH=1000 ipython -c "%run k-mers-gpu-ALUMNO21.ipynb"
+
+echo ""
+echo "==============================="
+echo "PRUEBA 2: N=3000, LENGTH=1000"
+echo "==============================="
+KMERS_N=3000 KMERS_LENGTH=1000 ipython -c "%run k-mers-gpu-ALUMNO21.ipynb"
+
+echo ""
+echo "==============================="
+echo "PRUEBA 3: N=300, LENGTH=10000"
+echo "==============================="
+KMERS_N=300 KMERS_LENGTH=10000 ipython -c "%run k-mers-gpu-ALUMNO21.ipynb"
