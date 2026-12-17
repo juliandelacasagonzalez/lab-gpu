@@ -1,0 +1,13 @@
+#!/bin/bash
+#SBATCH -p hpc-bio-bohr-excl
+#SBATCH --chdir=/home/alumno21/lab-gpu
+#SBATCH -J hamming_gpu
+#SBATCH --output=hamming_bohr-%j.out
+#SBATCH --error=hamming_bohr-%j.err
+
+module load anaconda/2025.06
+
+export HAMMING_N=1000
+export HAMMING_LENGTH=10000
+
+ipython -c "%run hamming-gpu-ALUMNO21.ipynb"
