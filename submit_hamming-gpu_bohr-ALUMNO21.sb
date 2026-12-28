@@ -6,5 +6,6 @@
 #SBATCH --error=hamming_bohr-%j.err
 
 module load anaconda/2025.06
+export LD_LIBRARY_PATH=$(ls -d /nas/hdd-0/modules/anaconda3-2025/lib/python3.13/site-packages/nvidia/*/lib | paste -sd:):$LD_LIBRARY_PATH
 
 ipython hamming-gpu-ALUMNO21.ipynb 1000 10000

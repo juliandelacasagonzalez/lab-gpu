@@ -1,0 +1,10 @@
+Parametros activos -> N=1000, LENGTH=10000
+1000 sequences x 10000 bases -> 499,500 pairs
+Hamming numpy (CPU)          468.631 s
+Parametros activos (CLI/env) -> N=1000, LENGTH=10000
+Hamming CuPy (GPU, sin copia, media 5 rep.):   0.0734 s | Coincide con numpy: True
+Dispositivo PyTorch: cuda NVIDIA GeForce RTX 2080 Ti
+Hamming PyTorch (GPU, sin copia):   0.1588 s | Coincide con numpy: True
+=== RESUMEN TIEMPOS (3.3.c) ===
+CuPy    - sin copia:   0.0655 s | con copia:   0.0679 s
+PyTorch - sin copia:   0.1482 s | con copia:   0.1390 s
