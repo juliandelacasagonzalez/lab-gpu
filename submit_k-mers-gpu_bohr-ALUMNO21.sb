@@ -6,6 +6,7 @@
 #SBATCH --error=kmers_bohr-%j.err
 
 module load anaconda/2025.06
+export LD_LIBRARY_PATH=$(ls -d /nas/hdd-0/modules/anaconda3-2025/lib/python3.13/site-packages/nvidia/*/lib | paste -sd:):$LD_LIBRARY_PATH
 
 echo "==============================="
 echo "PRUEBA 1: N=300, LENGTH=1000"

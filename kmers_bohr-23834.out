@@ -1,0 +1,32 @@
+===============================
+PRUEBA 1: N=300, LENGTH=1000
+===============================
+N=300, LENGTH=1000
+CPU k=4: 0.1731 s | k-mers distintos por secuencia (media): 250.9
+CPU k=6: 0.1971 s | k-mers distintos por secuencia (media): 883.2
+CuPy k=4: sin copia 0.0004 s | con copia 0.0005 s | ok=True
+CuPy k=6: sin copia 0.0004 s | con copia 0.0014 s | ok=True
+PyTorch k=4: sin copia 0.0006 s | con copia 0.0045 s | ok=True
+PyTorch k=6: sin copia 0.0006 s | con copia 0.0031 s | ok=True
+
+===============================
+PRUEBA 2: N=3000, LENGTH=1000
+===============================
+N=3000, LENGTH=1000
+CPU k=4: 1.4366 s | k-mers distintos por secuencia (media): 250.8
+CPU k=6: 2.0085 s | k-mers distintos por secuencia (media): 883.3
+CuPy k=4: sin copia 0.0019 s | con copia 0.0040 s | ok=True
+CuPy k=6: sin copia 0.0027 s | con copia 0.0234 s | ok=True
+PyTorch k=4: sin copia 0.0018 s | con copia 0.0029 s | ok=True
+PyTorch k=6: sin copia 0.0027 s | con copia 0.0169 s | ok=True
+
+===============================
+PRUEBA 3: N=300, LENGTH=10000
+===============================
+N=300, LENGTH=10000
+CPU k=4: 1.4739 s | k-mers distintos por secuencia (media): 256.0
+CPU k=6: 2.0309 s | k-mers distintos por secuencia (media): 3738.3
+CuPy k=4: sin copia 0.0018 s | con copia 0.0023 s | ok=True
+CuPy k=6: sin copia 0.0023 s | con copia 0.0041 s | ok=True
+PyTorch k=4: sin copia 0.0018 s | con copia 0.0023 s | ok=True
+PyTorch k=6: sin copia 0.0023 s | con copia 0.0041 s | ok=True
